@@ -1,0 +1,1 @@
+SELECT SpeedCameras.Camera_ID ,SpeedCameras.Address FROM SpeedCameras JOIN Intersections ON SpeedCameras.Intersection_ID = Intersections.Intersection_ID WHERE Intersections.Intersection LIKE '%ARCHER AND ASHLAND%';

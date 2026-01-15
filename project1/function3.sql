@@ -1,0 +1,1 @@
+SELECT SUM(RedViolations.Num_Violations) AS TotalViolRed FROM RedViolations WHERE RedViolations.Violation_Date = '2014-07-01';

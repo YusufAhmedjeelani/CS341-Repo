@@ -1,0 +1,1 @@
+SELECT SUM(RedViolations.Num_Violations) FROM RedViolations;

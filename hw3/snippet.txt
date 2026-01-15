@@ -1,0 +1,20 @@
+sql = """
+        SELECT C.Camera_ID, 'Red' AS Type, C.Address, C.Latitude, C.Longitude,
+               IFNULL(SUM(RV.Num_Violations), 0) AS Num_Violations
+        FROM RedCameras C
+        JOIN Intersections I ON C.Intersection_ID = I.Intersection_ID
+        LEFT JOIN RedViolations RV ON C.Camera_ID = RV.Camera_ID
+        WHERE I.Intersection = ?
+        GROUP BY C.Camera_ID, C.Address, C.Latitude, C.Longitude
+
+        UNION
+
+        SELECT C.Camera_ID, 'Speed' AS Type, C.Address, C.Latitude, C.Longitude,
+               IFNULL(SUM(SV.Num_Violations), 0) AS Num_Violations
+        FROM SpeedCameras C
+        JOIN Intersections I ON C.Intersection_ID = I.Intersection_ID
+        LEFT JOIN SpeedViolations SV ON C.Camera_ID = SV.Camera_ID
+        WHERE I.Intersection = ?
+        GROUP BY C.Camera_ID, C.Address, C.Latitude, C.Longitude
+
+    """

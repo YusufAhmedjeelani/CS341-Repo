@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vefMPd8lV0g=",
+  "success": true,
+  "projectFilePath": "/Users/yusufahmedjeelani/Desktop/341/HW6/hw6/hw6.fsproj",
+  "expectedPackageFiles": [
+    "/Users/yusufahmedjeelani/.nuget/packages/fsharp.core/9.0.201/fsharp.core.9.0.201.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2lIPKZbrHPs=",
+  "success": true,
+  "projectFilePath": "/Users/yusufahmedjeelani/Desktop/341/hw5/Homework5/Homework5.fsproj",
+  "expectedPackageFiles": [
+    "/Users/yusufahmedjeelani/.nuget/packages/fsharp.core/9.0.201/fsharp.core.9.0.201.nupkg.sha512"
+  ],
+  "logs": []
+}
